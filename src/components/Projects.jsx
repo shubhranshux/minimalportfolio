@@ -49,7 +49,7 @@ function ProjectCard({ project }) {
   }
 
   return (
-    <div className="proj-card flex-shrink-0 w-[85vw] md:w-[60vw] lg:w-[45vw] h-full" style={{ perspective: '2000px' }}>
+    <div className="proj-card flex-shrink-0 w-[85vw] md:w-[60vw] lg:w-[45vw] h-[90%] max-h-[550px]" style={{ perspective: '2000px' }}>
       <Link
         to={project.href}
         ref={cardRef}
@@ -181,9 +181,9 @@ export default function Projects() {
       <section 
         id="projects" 
         ref={containerRef} 
-        className="h-screen w-full flex flex-col justify-center overflow-hidden bg-background relative z-0"
+        className="h-screen w-full flex flex-col overflow-hidden bg-background relative z-0"
       >
-        <div className="absolute top-12 w-full flex justify-center z-10 pointer-events-auto">
+        <div className="w-full flex justify-center z-10 pointer-events-auto pt-8 md:pt-12 pb-4 md:pb-6">
           <div className="proj-title">
             <TrueFocus
               sentence="Selected Works"
@@ -200,7 +200,7 @@ export default function Projects() {
         {/* The Horizontal Slider Container */}
       <div 
         ref={sliderRef} 
-        className="flex items-center h-[75vh] px-6 md:px-12 lg:px-24 gap-6 md:gap-10 mt-16 w-max"
+        className="flex items-center h-[calc(100vh-140px)] px-6 md:px-12 lg:px-24 gap-6 md:gap-10 w-max"
       >
         {projects.map((project, index) => (
           <ProjectCard key={index} project={project} />

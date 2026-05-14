@@ -71,7 +71,7 @@ const TrueFocus = ({
           <span
             key={index}
             ref={el => (wordRefs.current[index] = el)}
-            className="relative text-[3rem] font-black cursor-pointer"
+            className="relative text-[2.5rem] md:text-[4.5rem] font-black cursor-pointer"
             style={{
               filter: isActive ? `blur(0px)` : `blur(${blurAmount}px)`,
               '--border-color': borderColor,

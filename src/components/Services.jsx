@@ -113,20 +113,9 @@ export default function Services() {
   return (
     <section id="services" ref={sectionRef} className="min-h-screen py-16 sm:py-20 md:py-28 px-5 sm:px-6 md:px-12 max-w-7xl mx-auto w-full flex flex-col justify-center scroll-mt-24">
       <div className="services-title">
-        <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight mb-6 sm:mb-8">
+        <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight mb-12 sm:mb-16 md:mb-20">
           What I Do <span className="text-indigo-400">/</span>
         </h2>
-        <div className="mb-12 sm:mb-16 md:mb-20">
-          <TrueFocus
-            sentence="Build Intelligence"
-            manualMode
-            blurAmount={6}
-            borderColor="#818cf8"
-            glowColor="rgba(129, 140, 248, 0.6)"
-            animationDuration={0.5}
-            pauseBetweenAnimations={1}
-          />
-        </div>
       </div>
 
       <div className="services-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 sm:gap-16 lg:gap-10">
