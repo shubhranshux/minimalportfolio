@@ -2,50 +2,59 @@ import { useRef } from 'react'
 import gsap from 'gsap'
 import { useGSAP } from '@gsap/react'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
+import TrueFocus from './TrueFocus.jsx'
 
 if (typeof window !== 'undefined') gsap.registerPlugin(ScrollTrigger)
 
 const services = [
   {
     num: '01',
-    title: 'Full Stack Development',
-    desc: 'From frontend interactions to backend APIs, I build complete web solutions. I work with modern stacks to deliver apps that are scalable, maintainable, and ready for real-world users.',
+    title: 'Generative AI',
+    desc: 'Intelligent AI systems that generate content, automate workflows, and enhance experiences.',
     techStack: [
-      { id: '01', name: 'React, FastAPI' },
-      { id: '02', name: 'REST APIs, Firebase, Docker' },
-      { id: '03', name: 'Git, GitHub, Postman' }
+      { id: '01', name: 'LLM Apps & Prompting' },
+      { id: '02', name: 'RAG Pipelines' },
+      { id: '03', name: 'AI Assistants' },
+      { id: '04', name: 'LangChain integration' },
+      { id: '05', name: 'Hugging Face models' }
     ]
   },
   {
     num: '02',
-    title: 'UI/UX & Frontend',
-    desc: 'I create clean, responsive, and user-friendly interfaces that provide seamless user experiences. I focus on clarity, accessibility, and smooth interactions to make products intuitive and engaging.',
+    title: 'Optimization',
+    desc: 'Optimizing systems with strong CS fundamentals for better efficiency and scalability.',
     techStack: [
-      { id: '01', name: 'TailwindCSS, GSAP' },
-      { id: '02', name: 'Figma → Pixel-perfect code' },
-      { id: '03', name: 'HTML, CSS, JavaScript' }
+      { id: '01', name: 'System Design' },
+      { id: '02', name: 'Query Optimization' },
+      { id: '03', name: 'DSA & Algorithms' },
+      { id: '04', name: 'Performance tuning' },
+      { id: '05', name: 'Memory management' }
     ]
   },
   {
     num: '03',
-    title: 'Optimization',
-    desc: 'I optimize applications for performance, scalability, and reliability. By applying strong fundamentals and efficient system design, I ensure applications remain fast, stable, and production-ready.',
+    title: 'Full Stack Dev',
+    desc: 'Scalable web applications with modern UIs and secure backend architectures.',
     techStack: [
-      { id: '01', name: 'Data Structures & Algorithms' },
-      { id: '02', name: 'DBMS, OOP, OS Fundamentals' },
-      { id: '03', name: 'Scalable systems & data pipelines' }
+      { id: '01', name: 'React & Next.js' },
+      { id: '02', name: 'Node.js & Express' },
+      { id: '03', name: 'AWS Serverless' },
+      { id: '04', name: 'REST & GraphQL APIs' },
+      { id: '05', name: 'PostgreSQL & MongoDB' }
     ]
   },
   {
     num: '04',
-    title: 'Machine Learning',
-    desc: 'I build intelligent systems that turn data into actionable insights. From data preprocessing to model deployment, I develop machine learning solutions that are accurate, efficient, and ready for real-world applications.',
+    title: 'Data Analytics',
+    desc: 'Data analysis and visualization to extract insights for decision-making.',
     techStack: [
-      { id: '01', name: 'Logistic Regression, Random Forest, Decision Tree, SVM' },
-      { id: '02', name: 'Scikit-learn, NumPy, Pandas, OpenCV' },
-      { id: '03', name: 'Data Preprocessing, Feature Engineering, Model Evaluation' }
+      { id: '01', name: 'Python Analytics' },
+      { id: '02', name: 'Power BI Dashboards' },
+      { id: '03', name: 'Data Visualization' },
+      { id: '04', name: 'Statistical modeling' },
+      { id: '05', name: 'Data cleaning (Pandas)' }
     ]
-  },
+  }
 ]
 
 export default function Services() {
@@ -104,9 +113,20 @@ export default function Services() {
   return (
     <section id="services" ref={sectionRef} className="min-h-screen py-16 sm:py-20 md:py-28 px-5 sm:px-6 md:px-12 max-w-7xl mx-auto w-full flex flex-col justify-center scroll-mt-24">
       <div className="services-title">
-        <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight mb-12 sm:mb-16 md:mb-20">
+        <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight mb-6 sm:mb-8">
           What I Do <span className="text-indigo-400">/</span>
         </h2>
+        <div className="mb-12 sm:mb-16 md:mb-20">
+          <TrueFocus
+            sentence="Build Intelligence"
+            manualMode
+            blurAmount={6}
+            borderColor="#818cf8"
+            glowColor="rgba(129, 140, 248, 0.6)"
+            animationDuration={0.5}
+            pauseBetweenAnimations={1}
+          />
+        </div>
       </div>
 
       <div className="services-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 sm:gap-16 lg:gap-10">
@@ -123,19 +143,19 @@ export default function Services() {
             }}
           >
             <div className="absolute inset-0 opacity-0 group-hover:opacity-40 group-active:opacity-40 transition-opacity duration-300 pointer-events-none bg-indigo-500/5 blur-xl" />
-            <div className="text-muted text-sm font-mono pb-6 border-b border-white/10 group-hover:border-indigo-400/50 transition-colors duration-500">
+            <div className="text-muted text-sm font-mono pb-6 border-b border-foreground/10 group-hover:border-indigo-400/50 transition-colors duration-500">
               {service.num}
             </div>
             
-            <h3 className="text-2xl sm:text-3xl font-semibold tracking-tight text-white/80 group-hover:text-white group-active:text-white transition-all duration-300">{service.title}</h3>
+            <h3 className="text-2xl sm:text-3xl font-semibold tracking-tight text-foreground/80 group-hover:text-foreground group-active:text-foreground transition-all duration-300">{service.title}</h3>
             
-            <p className="text-muted leading-relaxed font-light text-base sm:text-lg group-hover:text-white/90 group-active:text-white/90 transition-all duration-300">{service.desc}</p>
+            <p className="text-muted leading-relaxed font-light text-base sm:text-lg group-hover:text-foreground/90 group-active:text-foreground/90 transition-all duration-300">{service.desc}</p>
             
-            <div className="mt-6 sm:mt-8 flex flex-col border-t border-white/5 pt-2 group-hover:border-indigo-400/30 transition-colors duration-300">
+            <div className="mt-6 sm:mt-8 flex flex-col border-t border-foreground/5 pt-2 group-hover:border-indigo-400/30 transition-colors duration-300">
               {service.techStack.map((tech, techIdx) => (
                 <div 
                   key={techIdx} 
-                  className="group/tech py-5 flex items-center gap-5 border-b border-white/5 last:border-white/0 hover:border-indigo-400/30 transition-colors duration-300"
+                  className="group/tech py-5 flex items-center gap-5 border-b border-foreground/5 last:border-foreground/0 hover:border-indigo-400/30 transition-colors duration-300"
                 >
                   <span className="text-xs font-mono text-muted/50 group-hover/tech:text-indigo-400 transition-colors duration-300">
                     {tech.id}

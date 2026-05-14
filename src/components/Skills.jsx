@@ -7,7 +7,7 @@ if (typeof window !== 'undefined') gsap.registerPlugin(ScrollTrigger)
 
 export default function Skills() {
   const sectionRef = useRef(null)
-  const liClasses = 'text-base md:text-lg text-white/60 transition-all duration-300 md:cursor-pointer w-fit skill-item group relative py-1 active:scale-95 will-change-transform md:overflow-hidden flex items-center leading-relaxed'
+  const liClasses = 'text-base md:text-lg text-foreground/60 transition-all duration-300 md:cursor-pointer w-fit skill-item group relative py-1 active:scale-95 will-change-transform md:overflow-hidden flex items-center leading-relaxed'
 
   useGSAP(() => {
     // DESKTOP ANIMATIONS
@@ -93,13 +93,11 @@ export default function Skills() {
           opacity: 0,
           y: 120,
           scale: 0.8,
-          color: '#777777'
         },
         {
           opacity: 1,
           y: 0,
           scale: 1,
-          color: '#ffffff',
           duration: 4,
           stagger: 1,
           ease: 'power1.out',
@@ -217,27 +215,27 @@ export default function Skills() {
 
   const skillCategories = [
     {
-      title: 'Languages & Tools',
-      skills: ['Python', 'SQL', 'C++', 'Java', 'JavaScript', 'TypeScript', 'Git', 'Postman', 'Docker', 'Firebase']
+      title: 'Languages & Backend',
+      skills: ['JavaScript / TypeScript', 'Python & C++', 'Node.js & Express', 'AWS & Docker']
     },
     {
-      title: 'Frameworks & Libraries',
-      skills: ['React.js', 'FastAPI', 'Flask', 'Tailwind CSS', 'Bootstrap', 'GSAP']
+      title: 'Premium Frontend UI',
+      skills: ['React & Next.js', 'Tailwind CSS', 'Framer Motion (Premium Animations)', 'Lenis (Buttery Scrolling)']
     },
     {
-      title: 'Core CS Concepts',
-      skills: ['Data Structures & Algorithms', 'DBMS', 'OOP', 'Operating Systems', 'System Design']
+      title: 'Cinematic & 3D Web',
+      skills: ['GSAP (Cinematic Effects)', 'Three.js (3D Hero Sections)', 'Spline (Interactive 3D)', 'WebGL & Canvas']
     }
   ]
 
   return (
-    <section id="skills" ref={sectionRef} className="w-full bg-black min-h-screen py-16 md:py-28 flex items-center relative overflow-hidden scroll-mt-24">
+    <section id="skills" ref={sectionRef} className="w-full bg-background min-h-screen py-16 md:py-28 flex items-center relative overflow-hidden scroll-mt-24">
       <div className="max-w-6xl mx-auto px-5 md:px-6 w-full">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 items-center">
 
           <div className="w-full">
             <div className="skills-title-wrapper flex flex-col gap-2 max-w-[500px]">
-              <h2 className="skills-title text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold leading-tight tracking-tight text-white/90">
+              <h2 className="skills-title text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold leading-tight tracking-tight text-foreground/90">
                 <span className="skill-line block">DEVELOPER</span>
                 <span className="skill-line block">DESIGNER</span>
                 <span className="skill-line block">PROBLEM SOLVER.</span>
@@ -251,7 +249,7 @@ export default function Skills() {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-12 text-left">
               {skillCategories.map((category, catIdx) => (
                 <div key={catIdx} className="flex flex-col">
-                  <h3 className="skills-col-header text-lg font-semibold text-white mb-4 border-b border-white/10 pb-3">{category.title}</h3>
+                  <h3 className="skills-col-header text-lg font-semibold text-foreground mb-4 border-b border-foreground/10 pb-3">{category.title}</h3>
                   <ul className="flex flex-col space-y-3">
                     {category.skills.map((skill, skillIdx) => (
                       <li
@@ -261,8 +259,8 @@ export default function Skills() {
                         onTouchEnd={handleTouchEnd}
                         onTouchCancel={handleTouchEnd}
                       >
-                        <span className="skill-text block transition-transform duration-300 md:group-hover:-translate-y-full text-white/60">{skill}</span>
-                        <span className="absolute left-0 top-[2px] block translate-y-full transition-transform duration-300 md:group-hover:translate-y-0 text-white font-semibold hidden md:block pointer-events-none">{skill}</span>
+                        <span className="skill-text block transition-transform duration-300 md:group-hover:-translate-y-full text-foreground/60">{skill}</span>
+                        <span className="absolute left-0 top-[2px] block translate-y-full transition-transform duration-300 md:group-hover:translate-y-0 text-foreground font-semibold hidden md:block pointer-events-none">{skill}</span>
                       </li>
                     ))}
                   </ul>

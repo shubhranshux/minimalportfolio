@@ -3,7 +3,8 @@ import gsap from 'gsap'
 import { useGSAP } from '@gsap/react'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import Navbar from './Navbar.jsx'
-import ParticleBackground from './ParticleBackground.jsx'
+// import ParticleBackground from './ParticleBackground.jsx'
+import Orb from './Orb.jsx'
 
 if (typeof window !== 'undefined') {
   gsap.registerPlugin(ScrollTrigger)
@@ -68,26 +69,29 @@ export default function Hero() {
 
       {/* ── Rounded frame container ─────────────────────────── */}
       <div className="hero-frame">
-        {/* Three.js particle canvas — fills the frame */}
-        <ParticleBackground />
+        {/* Three.js particle canvas — detached, file kept */}
+        {/* <ParticleBackground /> */}
 
-        <div className="hero-content-wrapper relative z-10 flex flex-col justify-end px-6 sm:px-8 md:px-14 max-w-7xl mx-auto w-full min-h-[calc(100vh-72px-1.5rem)] pb-16 md:pb-20">
+        {/* Orb background */}
+        <div className="absolute inset-0 z-0">
+          <Orb hue={220} hoverIntensity={0.3} rotateOnHover={true} forceHoverState={false} backgroundColor="#000000" />
+        </div>
+
+        <div className="hero-content-wrapper relative z-10 pointer-events-none flex flex-col justify-end px-6 sm:px-8 md:px-14 max-w-7xl mx-auto w-full min-h-[calc(100vh-72px-1.5rem)] pb-16 md:pb-20">
           <div className="flex flex-col items-start gap-6">
             <div className="hero-name flex flex-col uppercase tracking-tighter leading-[0.9] font-bold text-[12vw] sm:text-[10vw] md:text-[9vw] lg:text-[130px]">
-              <span>Bishnuprasad</span>
-              <span className="hero-name-muted">Tripathy</span>
+              <span>Shubhranshu</span>
+              <span className="hero-name-muted">Behera</span>
             </div>
 
             <p className="hero-subtitle text-base sm:text-lg md:text-2xl font-medium flex flex-wrap gap-x-2 gap-y-1 mt-2 sm:mt-4">
               <span>Full Stack Developer</span>
               <span className="hero-pipe">|</span>
-              <span>ML Engineer</span>
-              <span className="hero-pipe">|</span>
-              <span>Python Developer</span>
+              <span>AI Engineer</span>
             </p>
 
             <p className="hero-desc max-w-md sm:max-w-lg leading-relaxed font-light text-sm sm:text-base">
-              I build fast, modern, scalable web applications with a focus on deep design aesthetics and premium user experiences.
+              Crafting intelligent systems and modern web experiences with clean design, smooth interactions, and scalable architecture.
             </p>
           </div>
         </div>

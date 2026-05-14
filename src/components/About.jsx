@@ -51,7 +51,7 @@ export default function About() {
   }, [])
 
   return (
-    <section id="about" className="w-full min-h-screen flex justify-center items-center px-4 sm:px-5 md:px-12 lg:px-24 py-16 sm:py-20 md:py-28 relative bg-black">
+    <section id="about" className="w-full min-h-screen flex justify-center items-center px-4 sm:px-5 md:px-12 lg:px-24 py-16 sm:py-20 md:py-28 relative bg-background">
       <div ref={containerRef} className="flex flex-col md:flex-row items-start md:items-start justify-between gap-10 sm:gap-12 md:gap-20 w-full max-w-7xl text-left">
         {/* Text Content */}
         <div className="w-full md:w-[60%] max-w-2xl">
@@ -63,25 +63,20 @@ export default function About() {
             ref={titleRef}
             className="text-2xl sm:text-3xl md:text-5xl leading-[1.2] md:leading-[1.1] font-semibold mb-6 md:mb-8"
           >
-            <span className="text-white ">Hi, I'm Bishnu.</span>{' '}
-            <span className="text-white/30">
+            <span className="text-foreground">Hi, I'm Shubhranshu.</span>{' '}
+            <span className="text-foreground/30">
               Obsessed with building things that matter.
             </span>
           </p>
 
           <p
             ref={textRef}
-            className="text-sm sm:text-base md:text-lg text-white/50 leading-6 sm:leading-7 md:leading-8 tracking-wide text-left md:text-justify mt-4 md:mt-6"
+            className="text-sm sm:text-base md:text-lg text-foreground/50 leading-6 sm:leading-7 md:leading-8 tracking-wide text-left md:text-justify mt-4 md:mt-6"
           >
-          I'm a self-driven full-stack developer from Odisha, passionate about building real-world, scalable applications. I specialize in crafting clean frontend experiences backed by strong backend logic.<br />
-           Currently pursuing Computer Science, I actively work with React, Next.js, FastAPI, and Python to create impactful digital solutions.
+          I'm a full-stack developer passionate about building scalable, real-world applications. Currently pursuing Computer Science, I specialize in React, Next.js, and Python to craft modern, user-friendly solutions.<br /><br />
+          My focus is on writing clean, maintainable code that ensures high performance and seamless user experiences. I thrive on solving complex problems and taking ideas from concept to deployment.<br /><br />
 
-I enjoy solving complex problems and turning ideas into functional, user-friendly products. My approach focuses on writing clean, maintainable code while ensuring performance and scalability in every project I build.
-<br />
-Beyond development, I'm constantly learning and exploring new technologies to stay ahead in this fast-evolving tech landscape. I believe in continuous improvement and building projects that not only work but create real value.
-<br />
-
-<span className="text-white">
+<span className="text-foreground">
     If you're looking for someone who can take a project from concept to deployment
   </span>{' '}
   <br />
@@ -128,9 +123,9 @@ Beyond development, I'm constantly learning and exploring new technologies to st
           <div className="absolute w-[220px] h-[220px] sm:w-[280px] sm:h-[280px] md:w-[420px] md:h-[420px] rounded-xl bg-green-500/20 blur-3xl -z-10" />
 
           <img
-            src="/profile5.png"
-            alt="Bishnuprasad Profile"
-            className="w-[220px] h-[280px] sm:w-[260px] sm:h-[340px] md:w-[370px] md:h-[500px] rounded-none object-cover object-[center_30%] border border-white/10 shadow-2xl md:hover:scale-105 transition duration-500"
+            src="/profile6.webp"
+            alt="Shubhranshu Behera Profile"
+            className="w-[220px] h-[280px] sm:w-[260px] sm:h-[340px] md:w-[370px] md:h-[500px] rounded-none object-cover object-[center_30%] border border-foreground/10 shadow-2xl md:hover:scale-105 transition duration-500"
           />
 
           {/* Resume Button */}
@@ -139,24 +134,24 @@ Beyond development, I'm constantly learning and exploring new technologies to st
               href="/resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-sm font-medium px-6 sm:px-10 md:px-12 py-3 border border-white/20 hover:border-[#22c55e] hover:bg-[#22c55e]/10 hover:text-[#22c55e] transition duration-300 w-full sm:w-auto text-center"
+              className="text-sm font-medium px-6 sm:px-10 md:px-12 py-3 border border-foreground/20 hover:border-[#22c55e] hover:bg-[#22c55e]/10 hover:text-[#22c55e] transition duration-300 w-full sm:w-auto text-center"
             >
               View Résumé ↗
             </a>
 
             <a
               href="/resume.pdf"
-              download="Bishnuprasad_Tripathy_Resume.pdf"
-              className="px-4 py-3 border border-white/20 hover:border-[#22c55e] hover:bg-[#22c55e]/10 hover:text-[#22c55e] transition duration-300 rounded-none w-full sm:w-auto text-center"
+              download="Shubhranshu_Behera_Resume.pdf"
+              className="px-4 py-3 border border-foreground/20 hover:border-[#22c55e] hover:bg-[#22c55e]/10 hover:text-[#22c55e] transition duration-300 rounded-none w-full sm:w-auto text-center"
             >
               ↓
             </a>
           </div>
 
           {/* Email */}
-          <div className="flex items-center justify-center md:justify-start gap-2 text-xs sm:text-sm text-white/60 hover:text-[#22c55e] transition duration-300 cursor-pointer text-center md:text-left">
+          <div className="flex items-center justify-center md:justify-start gap-2 text-xs sm:text-sm text-foreground/60 hover:text-[#22c55e] transition duration-300 cursor-pointer text-center md:text-left">
             <Mail size={16} />
-            <span>bishnuprasadtripathy.work@gmail.com</span>
+            <span>shubhranshu1012@gmail.com</span>
           </div>
         </div>
       </div>

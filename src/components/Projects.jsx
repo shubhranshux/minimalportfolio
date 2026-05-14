@@ -9,12 +9,9 @@ if (typeof window !== 'undefined') {
 }
 
 const projects = [
-  { name: 'Velora', description: 'A smart AI-powered expense tracking app built with modern web tech.', year: '2024', tag: 'Mobile App', href: '/projects/velora', glowColor: 'bg-blue-500' },
-  { name: 'CardioPredict', description: 'Machine learning-based heart risk prediction system using advanced datasets.', year: '2024', tag: 'Healthcare AI', href: '/projects/heart-disease', glowColor: 'bg-rose-500' },
-  { name: 'DiaPredict', description: 'Machine learning-based diabetes prediction system deployed on edge.', year: '2023', tag: 'Data Science', href: '/projects/ai-proctoring', glowColor: 'bg-emerald-400' },
-  { name: 'Quantum UI', description: 'A futuristic design system and component library for modern applications.', year: '2025', tag: 'Design System', href: '#', glowColor: 'bg-violet-500' },
-  { name: 'NeuralNet', description: 'Deep learning visualizer for complex convolutional networks.', year: '2025', tag: 'WebGL', href: '#', glowColor: 'bg-fuchsia-500' },
-  { name: 'FinFlow', description: 'Real-time cryptocurrency analytics dashboard with high-frequency charting.', year: '2023', tag: 'FinTech', href: '#', glowColor: 'bg-amber-500' }
+  { name: 'Learnpulse', description: 'A comprehensive course selling platform for students and instructors.', year: '2024', tag: 'Web App', href: '/projects/learnpulse', glowColor: 'bg-indigo-500' },
+  { name: 'Scratch', description: 'A simple, serverless note-taking application.', year: '2024', tag: 'Web App', href: '/projects/scratch', glowColor: 'bg-sky-500' },
+  { name: 'Urban Decor', description: 'Fullstack furniture selling platform with role-based access control.', year: '2024', tag: 'E-Commerce', href: '/projects/urbandecor', glowColor: 'bg-amber-500' }
 ]
 
 function ProjectCard({ project }) {
@@ -66,7 +63,7 @@ function ProjectCard({ project }) {
         }}
       >
         {/* Base Dark Container */}
-        <div className="absolute inset-0 bg-[#070707] rounded-[40px] overflow-hidden shadow-2xl transition-all duration-500 group-hover:shadow-[0_0_80px_rgba(255,255,255,0.05)] border border-white/5">
+        <div className="absolute inset-0 bg-card rounded-[40px] overflow-hidden shadow-2xl transition-all duration-500 group-hover:shadow-[0_0_80px_rgba(255,255,255,0.05)] border border-foreground/5">
           
           {/* Dynamic Cursor Spotlight (The Unreal Glow) */}
           <div 
@@ -82,7 +79,7 @@ function ProjectCard({ project }) {
           <div className="absolute inset-0 opacity-20 mix-blend-overlay pointer-events-none" style={{ backgroundImage: "url('data:image/svg+xml,%3Csvg viewBox=%220 0 200 200%22 xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cfilter id=%22noiseFilter%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%220.85%22 numOctaves=%223%22 stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23noiseFilter)%22/%3E%3C/svg%3E')" }} />
 
           {/* Glass Overlay Diffuser */}
-          <div className="absolute inset-[1px] bg-white/[0.01] backdrop-blur-[2px] rounded-[39px] pointer-events-none border border-white/[0.05]" />
+          <div className="absolute inset-[1px] bg-foreground/[0.01] backdrop-blur-[2px] rounded-[39px] pointer-events-none border border-foreground/[0.05]" />
         </div>
 
         {/* Content Layer (Elevated in 3D Space) */}
@@ -92,10 +89,10 @@ function ProjectCard({ project }) {
         >
           {/* Top Bar */}
           <div className="flex justify-between items-start">
-            <div className="px-5 py-2 rounded-full border border-white/10 bg-black/40 backdrop-blur-xl text-sm font-mono text-white/80 shadow-lg">
+            <div className="px-5 py-2 rounded-full border border-foreground/10 bg-background/40 backdrop-blur-xl text-sm font-mono text-foreground/80 shadow-lg">
               {project.year}
             </div>
-            <div className="w-16 h-16 rounded-full border border-white/10 bg-black/40 backdrop-blur-xl flex items-center justify-center group-hover:bg-white group-hover:text-black transition-colors duration-500 shadow-lg">
+            <div className="w-16 h-16 rounded-full border border-foreground/10 bg-background/40 backdrop-blur-xl flex items-center justify-center group-hover:bg-foreground group-hover:text-background transition-colors duration-500 shadow-lg text-foreground">
               <span className="text-2xl font-light transform group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform duration-500">↗</span>
             </div>
           </div>
@@ -103,15 +100,15 @@ function ProjectCard({ project }) {
           {/* Bottom Text Area */}
           <div className="flex flex-col gap-6">
             <div className="flex">
-              <span className="px-4 py-1.5 rounded-full border border-white/10 bg-white/5 backdrop-blur-xl text-xs tracking-widest uppercase text-white/80 shadow-lg">
+              <span className="px-4 py-1.5 rounded-full border border-foreground/10 bg-foreground/5 backdrop-blur-xl text-xs tracking-widest uppercase text-foreground/80 shadow-lg">
                 {project.tag}
               </span>
             </div>
             <div>
-              <h3 className="text-4xl md:text-5xl lg:text-7xl font-extrabold tracking-tighter text-transparent bg-clip-text bg-gradient-to-br from-white to-white/40 mb-4">
+              <h3 className="text-4xl md:text-5xl lg:text-7xl font-extrabold tracking-tighter text-transparent bg-clip-text bg-gradient-to-br from-foreground to-foreground/40 mb-4">
                 {project.name}
               </h3>
-              <p className="text-zinc-400 text-lg md:text-xl font-light max-w-2xl leading-relaxed line-clamp-2">
+              <p className="text-muted text-lg md:text-xl font-light max-w-2xl leading-relaxed line-clamp-2">
                 {project.description}
               </p>
             </div>
@@ -183,10 +180,10 @@ export default function Projects() {
       <section 
         id="projects" 
         ref={containerRef} 
-        className="h-screen w-full flex flex-col justify-center overflow-hidden bg-black relative z-0"
+        className="h-screen w-full flex flex-col justify-center overflow-hidden bg-background relative z-0"
       >
         <div className="absolute top-12 left-6 md:left-12 lg:left-24 z-10">
-          <h2 className="text-3xl md:text-5xl font-bold tracking-tight proj-title overflow-hidden flex gap-2">
+          <h2 className="text-3xl md:text-5xl font-bold tracking-tight proj-title overflow-hidden flex gap-2 text-foreground">
             <span className="inline-block">Selected</span>
             <span className="inline-block">Works</span>
             <span className="text-indigo-400 inline-block">/</span>

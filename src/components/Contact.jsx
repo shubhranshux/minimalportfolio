@@ -227,7 +227,7 @@ export default function Contact() {
   }
 
   return (
-    <section id="contact" className="min-h-screen py-16 md:py-28 px-4 sm:px-5 md:px-12 max-w-7xl mx-auto w-full flex flex-col justify-center overflow-hidden">
+    <section id="contact" className="min-h-screen py-16 md:py-28 px-4 sm:px-5 md:px-12 max-w-7xl mx-auto w-full flex flex-col justify-center overflow-hidden bg-background">
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-8">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -241,7 +241,7 @@ export default function Contact() {
             <span className="w-2 h-5 bg-indigo-500 animate-pulse"></span>
           </p>
 
-          <h2 key={dynamicHeading} ref={headingRef} className="text-3xl sm:text-4xl md:text-7xl font-bold tracking-tight md:tracking-tighter uppercase leading-tight space-y-1 md:space-y-2 break-words">
+          <h2 key={dynamicHeading} ref={headingRef} className="text-3xl sm:text-4xl md:text-7xl font-bold tracking-tight md:tracking-tighter uppercase leading-tight space-y-1 md:space-y-2 break-words text-foreground">
             {dynamicHeading === "LET'S MAKE IT HAPPEN" ? (
               <>
                 <div ref={topLineRef}>LET'S MAKE</div>
@@ -326,7 +326,7 @@ export default function Contact() {
                 type="text"
                 name="from_name"
                 placeholder="Name"
-                className="w-full bg-transparent border-b border-white/20 py-3 md:py-4 outline-none focus:border-indigo-400 transition-colors font-light text-base md:text-lg placeholder:text-muted/50"
+                className="w-full bg-transparent border-b border-foreground/20 py-3 md:py-4 outline-none focus:border-indigo-400 transition-colors font-light text-base md:text-lg text-foreground placeholder:text-muted"
               />
             </div>
             <div className="group relative">
@@ -334,7 +334,7 @@ export default function Contact() {
                 type="email"
                 name="from_email"
                 placeholder="Email address"
-                className="w-full bg-transparent border-b border-white/20 py-3 md:py-4 outline-none focus:border-indigo-400 transition-colors font-light text-base md:text-lg placeholder:text-muted/50"
+                className="w-full bg-transparent border-b border-foreground/20 py-3 md:py-4 outline-none focus:border-indigo-400 transition-colors font-light text-base md:text-lg text-foreground placeholder:text-muted"
               />
             </div>
             <div className="group relative">
@@ -356,13 +356,13 @@ export default function Contact() {
                     setTopText('This could be something big.')
                   }
                 }}
-                className="w-full bg-transparent border-b border-white/20 py-3 md:py-4 outline-none focus:border-indigo-400 transition-colors font-light text-base md:text-lg placeholder:text-muted/50 resize-none"
+                className="w-full bg-transparent border-b border-foreground/20 py-3 md:py-4 outline-none focus:border-indigo-400 transition-colors font-light text-base md:text-lg text-foreground placeholder:text-muted resize-none"
               ></textarea>
             </div>
 
             <button
               type="submit"
-              className="group flex items-center justify-between border border-white/20 rounded-full px-6 md:px-8 py-3 md:py-4 mt-4 hover:bg-white hover:text-black transition-all duration-300 active:scale-95"
+              className="group flex items-center justify-between border border-foreground/20 rounded-full px-6 md:px-8 py-3 md:py-4 mt-4 hover:bg-foreground hover:text-background transition-all duration-300 active:scale-95 text-foreground"
             >
               <span className="text-lg font-medium tracking-wide">Get a quote</span>
               <ArrowUpRight className="w-5 h-5 group-hover:rotate-45 transition-transform duration-300" />
