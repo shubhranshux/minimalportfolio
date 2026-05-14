@@ -77,7 +77,7 @@ export default function About() {
           My focus is on writing clean, maintainable code that ensures high performance and seamless user experiences. I thrive on solving complex problems and taking ideas from concept to deployment.<br /><br />
 
 <span className="text-foreground">
-    If you're looking for a developer who can blend high-end cinematic UI with a robust backend architecture
+    If you're looking for someone who can take a project from concept to deployment
   </span>{' '}
   <br />
   <span
