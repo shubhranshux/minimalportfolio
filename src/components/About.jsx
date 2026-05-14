@@ -73,11 +73,11 @@ export default function About() {
             ref={textRef}
             className="text-sm sm:text-base md:text-lg text-foreground/50 leading-6 sm:leading-7 md:leading-8 tracking-wide text-left md:text-justify mt-4 md:mt-6"
           >
-          I'm a full-stack developer passionate about building scalable, real-world applications. Currently pursuing Computer Science, I specialize in React, Next.js, and Python to craft modern, user-friendly solutions.<br /><br />
-          My focus is on writing clean, maintainable code that ensures high performance and seamless user experiences. I thrive on solving complex problems and taking ideas from concept to deployment.<br /><br />
+          I'm a creative full-stack developer specializing in blending robust backend architectures with premium, interactive frontend experiences. Leveraging tools like GSAP, Three.js, and Framer Motion, I build buttery-smooth, cinematic web applications that leave a lasting impression.<br /><br />
+          Beyond just writing clean and scalable code, my focus is on pushing the boundaries of web design—integrating 3D environments, complex animations, and highly optimized performance to take digital products from standard to exceptional.<br /><br />
 
 <span className="text-foreground">
-    If you're looking for someone who can take a project from concept to deployment
+    If you're looking for someone who can merge cinematic UI motion with powerful backend logic
   </span>{' '}
   <br />
   <span

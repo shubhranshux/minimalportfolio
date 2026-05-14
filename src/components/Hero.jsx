@@ -74,7 +74,7 @@ export default function Hero() {
 
         {/* Orb background */}
         <div className="absolute inset-0 z-0">
-          <Orb hue={220} hoverIntensity={0.3} rotateOnHover={true} forceHoverState={false} backgroundColor="#ffffff" />
+          <Orb hue={220} hoverIntensity={0.3} rotateOnHover={true} forceHoverState={false} backgroundColor="#000000" />
         </div>
 
         <div className="hero-content-wrapper relative z-10 pointer-events-none flex flex-col justify-end px-6 sm:px-8 md:px-14 max-w-7xl mx-auto w-full min-h-[calc(100vh-72px-1.5rem)] pb-16 md:pb-20">
