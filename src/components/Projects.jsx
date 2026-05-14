@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import gsap from 'gsap'
 import { useGSAP } from '@gsap/react'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
+import TrueFocus from './TrueFocus.jsx'
 
 if (typeof window !== 'undefined') {
   gsap.registerPlugin(ScrollTrigger)
@@ -182,12 +183,18 @@ export default function Projects() {
         ref={containerRef} 
         className="h-screen w-full flex flex-col justify-center overflow-hidden bg-background relative z-0"
       >
-        <div className="absolute top-12 left-6 md:left-12 lg:left-24 z-10">
-          <h2 className="text-3xl md:text-5xl font-bold tracking-tight proj-title overflow-hidden flex gap-2 text-foreground">
-            <span className="inline-block">Selected</span>
-            <span className="inline-block">Works</span>
-            <span className="text-indigo-400 inline-block">/</span>
-          </h2>
+        <div className="absolute top-12 w-full flex justify-center z-10 pointer-events-auto">
+          <div className="proj-title">
+            <TrueFocus
+              sentence="Selected Works"
+              manualMode
+              blurAmount={6}
+              borderColor="#818cf8"
+              glowColor="rgba(129, 140, 248, 0.6)"
+              animationDuration={0.5}
+              pauseBetweenAnimations={1}
+            />
+          </div>
         </div>
 
         {/* The Horizontal Slider Container */}
