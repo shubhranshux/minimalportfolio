@@ -73,14 +73,10 @@ export default function About() {
             ref={textRef}
             className="text-sm sm:text-base md:text-lg text-foreground/50 leading-6 sm:leading-7 md:leading-8 tracking-wide text-left md:text-justify mt-4 md:mt-6"
           >
-          I'm a creative full-stack developer specializing in blending robust backend architectures with premium, interactive frontend experiences. Leveraging tools like GSAP, Three.js, and Framer Motion, I build buttery-smooth, cinematic web applications that leave a lasting impression.<br /><br />
-          Beyond just writing clean and scalable code, my focus is on pushing the boundaries of web design—integrating 3D environments, complex animations, and highly optimized performance to take digital products from standard to exceptional.<br /><br />
+          I’m a creative Full Stack & Generative AI Developer specializing in building scalable backend systems and premium, interactive frontend experiences. Using technologies like React, Express.js, FastAPI, LangChain, Docker, and PostgreSQL, I create intelligent web applications that combine performance, scalability, and modern design..<br /><br />
+          Beyond developing clean and efficient architectures, I focus on crafting immersive digital experiences through tools like GSAP, Three.js, Framer Motion, and Tailwind CSS—integrating cinematic animations, AI-powered workflows, and optimized user interactions to transform ideas into next-generation digital products.<br /><br />
 
-<span className="text-foreground">
-    If you're looking for someone who can merge cinematic UI motion with powerful backend logic
-  </span>{' '}
-  <br />
-  <span
+<span
   ref={(el) => {
     if (!el) return
 

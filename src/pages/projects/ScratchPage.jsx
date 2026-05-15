@@ -5,7 +5,7 @@ export default function ScratchPage() {
     <ProjectLayout
       title="Scratch"
       year="2024"
-      liveUrl="#"
+      liveUrl="https://scratchthenotetaking.netlify.app/"
       githubUrl="https://github.com/shubhranshux/notes-server"
       imageSrc="/projects/scratch.png"
       imageAlt="Scratch — A simple note-taking app"
