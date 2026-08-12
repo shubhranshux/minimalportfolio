@@ -1,7 +1,6 @@
 import { motion } from 'framer-motion'
 import { ArrowUpRight } from 'lucide-react'
 import { useEffect, useState, useRef } from 'react'
-import emailjs from '@emailjs/browser'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 
@@ -194,36 +193,52 @@ export default function Contact() {
     )
   }, [dynamicHeading])
 
+  const updateHeading = () => {
+    if (!formRef.current) return
+
+    const form = formRef.current
+    const name = form.from_name.value.trim()
+    const email = form.from_email.value.trim()
+    const message = form.message.value.trim()
+
+    if (!name && !email && !message) {
+      setDynamicHeading("LET'S MAKE IT HAPPEN")
+      setTopText('Have a project in mind?')
+    } else if (name && !email && !message) {
+      setDynamicHeading(`Hey ${name} 👋`)
+      setTopText('Nice to meet you!')
+    } else if (name && email && !message) {
+      setDynamicHeading('Looks interesting 👀')
+      setTopText('Hmm… tell me more.')
+    } else if (message.length <= 10) {
+      setDynamicHeading('Looks interesting 👀')
+      setTopText('Hmm… tell me more.')
+    } else {
+      setDynamicHeading("Let's make this real.")
+      setTopText('This could be something big.')
+    }
+  }
+
   const sendEmail = (e) => {
     e.preventDefault()
 
     if (!formRef.current) return
 
     const form = formRef.current
+    const name = form.from_name.value.trim()
+    const email = form.from_email.value.trim()
+    const message = form.message.value.trim()
 
-    emailjs.send(
-      'service_eqbf576',
-      'template_sq4dc4k',
-      {
-        from_name: form.from_name.value,
-        from_email: form.from_email.value,
-        message: form.message.value,
-      },
-      'hhkIyDlye36-FQZSq'
+    const subject = encodeURIComponent(`Project Inquiry from ${name || 'Someone'}`)
+    const body = encodeURIComponent(
+      `Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`
     )
-      .then(
-        (result) => {
-          console.log('SUCCESS:', result.text)
-          setDynamicHeading('Awesome idea. Let\'s make it happen')
-          setTopText('Got it. Let\'s build this')
-          form.reset()
-        },
-        (error) => {
-          console.log('FAILED:', error.text)
-          setDynamicHeading('Oops! Something went wrong')
-          setTopText('Try again or contact me directly.')
-        }
-      )
+
+    window.location.href = `mailto:shubhranshu1012@gmail.com?subject=${subject}&body=${body}`
+
+    setDynamicHeading('Awesome idea. Let\'s make it happen')
+    setTopText('Got it. Let\'s build this')
+    form.reset()
   }
 
   return (
@@ -326,6 +341,7 @@ export default function Contact() {
                 type="text"
                 name="from_name"
                 placeholder="Name"
+                onChange={() => updateHeading()}
                 className="w-full bg-transparent border-b border-foreground/20 py-3 md:py-4 outline-none focus:border-indigo-400 transition-colors font-light text-base md:text-lg text-foreground placeholder:text-muted"
               />
             </div>
@@ -334,6 +350,7 @@ export default function Contact() {
                 type="email"
                 name="from_email"
                 placeholder="Email address"
+                onChange={() => updateHeading()}
                 className="w-full bg-transparent border-b border-foreground/20 py-3 md:py-4 outline-none focus:border-indigo-400 transition-colors font-light text-base md:text-lg text-foreground placeholder:text-muted"
               />
             </div>
@@ -342,20 +359,7 @@ export default function Contact() {
                 name="message"
                 placeholder="Message"
                 rows={3}
-                onChange={(e) => {
-                  const value = e.target.value
-
-                  if (value.length === 0) {
-                    setDynamicHeading("LET'S MAKE IT HAPPEN")
-                    setTopText('Have a project in mind?')
-                  } else if (value.length <= 10) {
-                    setDynamicHeading('Looks interesting 👀')
-                    setTopText('Hmm… tell me more.')
-                  } else {
-                    setDynamicHeading("Let's make this real.")
-                    setTopText('This could be something big.')
-                  }
-                }}
+                onChange={() => updateHeading()}
                 className="w-full bg-transparent border-b border-foreground/20 py-3 md:py-4 outline-none focus:border-indigo-400 transition-colors font-light text-base md:text-lg text-foreground placeholder:text-muted resize-none"
               ></textarea>
             </div>

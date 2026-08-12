@@ -137,7 +137,7 @@ export default function About() {
 
             <a
               href="/resume.pdf"
-              download="Shubhranshu_Behera_Resume.pdf"
+              download="Behera_Shubhranshu_Resume.pdf"
               className="px-4 py-3 border border-foreground/20 hover:border-[#22c55e] hover:bg-[#22c55e]/10 hover:text-[#22c55e] transition duration-300 rounded-none w-full sm:w-auto text-center"
             >
               ↓

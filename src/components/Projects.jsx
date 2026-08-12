@@ -68,7 +68,7 @@ function ProjectCard({ project }) {
           
           {/* Dynamic Cursor Spotlight (The Unreal Glow) */}
           <div 
-            className={`absolute w-[600px] h-[600px] rounded-full blur-[100px] pointer-events-none opacity-0 group-hover:opacity-60 transition-opacity duration-700 mix-blend-screen ${project.glowColor}`}
+            className={`absolute w-[600px] h-[600px] rounded-full blur-[100px] pointer-events-none opacity-0 group-hover:opacity-60 transition-opacity duration-700 mix-blend-multiply dark:mix-blend-screen ${project.glowColor}`}
             style={{
               transform: 'translate(-50%, -50%)',
               left: 'var(--mouse-x, -1000px)',
@@ -189,8 +189,8 @@ export default function Projects() {
               sentence="Selected Works"
               manualMode
               blurAmount={6}
-              borderColor="#818cf8"
-              glowColor="rgba(129, 140, 248, 0.6)"
+              borderColor="transparent"
+              glowColor="transparent"
               animationDuration={0.5}
               pauseBetweenAnimations={1}
             />

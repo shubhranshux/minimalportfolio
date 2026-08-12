@@ -216,11 +216,11 @@ export default function Skills() {
   const skillCategories = [
     {
       title: 'Languages & Backend',
-      skills: ['JavaScript / TypeScript', 'Python & C++', 'Node.js & Express', 'AWS & Docker']
+      skills: ['JavaScript ', 'Python & C++', 'Node.js & Express', 'AWS & Docker']
     },
     {
       title: 'Premium Frontend UI',
-      skills: ['React & Next.js', 'Tailwind CSS', 'Framer Motion (Premium Animations)', 'Lenis (Buttery Scrolling)']
+      skills: ['React', 'Tailwind CSS', 'Framer Motion (Premium Animations)', 'Lenis (Buttery Scrolling)']
     },
     {
       title: 'Cinematic & 3D Web',
